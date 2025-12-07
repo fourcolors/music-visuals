@@ -1,0 +1,22 @@
+{
+  "name": "music-visuals",
+  "version": "1.0.0",
+  "description": "GPU-accelerated fractal music visualizer with infinite zoom",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve -p 3000",
+    "dev": "npx live-server --port=3000"
+  },
+  "keywords": [
+    "fractal",
+    "music",
+    "visualizer",
+    "p5js",
+    "webgl"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.4",
+    "live-server": "^1.2.2"
+  }
+}
